@@ -1,9 +1,15 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,30:16213e,60:0f3460,100:533483&height=280&section=header&text=Abdul%20Rauf&desc=Full-Stack%20Developer%20%7C%20AI-SaaS%20Builder%20%7C%20ML%20Engineer&fontSize=80&animation=fadeIn&fontColor=FFFFFF&descSize=20&fontAlignY=38&descAlignY=58"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,30:16213e,60:0f3460,100:533483&height=280&section=header&text=Abdul%20Rauf&desc=Full-Stack%20Developer%20%7C%20AI-SaaS%20Builder%20%7C%20ML%20Engineer&fontSize=80&animation=fadeIn&fontColor=FFFFFF&descSize=20&fontAlignY=38&descAlignY=58">
+    <img width="100%" alt="Abdul Rauf — Full-Stack Developer, AI-SaaS Builder, ML Engineer" src="assets/header-light.svg"/>
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2800&pause=600&color=F59E0B&center=true&width=860&lines=Building+AI-Powered+SaaS+Platforms;ML+Pipelines+%7C+LLM+Integrations+%7C+Next.js+15;Crafting+High-Contrast+Developer+Experiences;Teaching+Assistant+%40+FAST+NUCES;Always+shipping.+Always+learning." alt="Typing SVG" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2800&pause=600&color=F59E0B&center=true&width=860&lines=Building+AI-Powered+SaaS+Platforms;ML+Pipelines+%7C+LLM+Integrations+%7C+Next.js+15;Crafting+High-Contrast+Developer+Experiences;Teaching+Assistant+%40+FAST+NUCES;Always+shipping.+Always+learning.">
+    <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2800&pause=600&color=B45309&center=true&width=860&lines=Building+AI-Powered+SaaS+Platforms;ML+Pipelines+%7C+LLM+Integrations+%7C+Next.js+15;Crafting+High-Contrast+Developer+Experiences;Teaching+Assistant+%40+FAST+NUCES;Always+shipping.+Always+learning."/>
+  </picture>
 </p>
 
 <p align="center">
@@ -255,13 +261,18 @@ export default { focusedOn, mission };
 
 ## GitHub Activity
 
+<table align="center" width="100%">
+<tr>
+<td align="center">
 <p align="center">
-<a href="https://github.com/rauf17"><img width="100%" alt="Abdul Rauf's GitHub streak" src="https://streak-stats.demolab.com?user=rauf17&background=135%2C1a1a2e%2C16213e&hide_border=true&stroke=533483&ring=F59E0B&fire=F59E0B&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=F59E0B&sideLabels=E5E7EB&dates=9CA3AF&border_radius=10&date_format=j%20M%5B%20Y%5D"/></a>
+<a href="https://github.com/rauf17"><picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=rauf17&theme=transparent&hide_border=true&date_format=j%20M%5B%20Y%5D&stroke=533483&ring=F59E0B&fire=F59E0B&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=F59E0B&sideLabels=E5E7EB&dates=9CA3AF"><img width="100%" alt="Abdul Rauf's GitHub streak" src="https://streak-stats.demolab.com?user=rauf17&theme=transparent&hide_border=true&date_format=j%20M%5B%20Y%5D&stroke=D0D7DE&ring=B45309&fire=B45309&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=B45309&sideLabels=424A53&dates=6E7781"/></picture></a>
 </p>
-
 <p align="center">
-<a href="https://github.com/rauf17"><img width="49.6%" alt="Abdul Rauf's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=rauf17&show_icons=true&count_private=true&rank_icon=github&card_width=495&line_height=24.3&bg_color=135%2C1a1a2e%2C16213e&hide_border=true&title_color=F59E0B&icon_color=F59E0B&text_color=E5E7EB&ring_color=F59E0B&border_radius=10"/></a> <a href="https://github.com/rauf17?tab=repositories"><img width="49.6%" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rauf17&layout=compact&langs_count=8&card_width=495&hide=jupyter%20notebook&bg_color=135%2C1a1a2e%2C16213e&hide_border=true&title_color=F59E0B&text_color=E5E7EB&border_radius=10"/></a>
+<a href="https://github.com/rauf17"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=rauf17&show_icons=true&count_private=true&rank_icon=github&card_width=495&line_height=24.3&theme=transparent&hide_border=true&title_color=F59E0B&icon_color=F59E0B&text_color=E5E7EB&ring_color=F59E0B"><img width="49%" alt="Abdul Rauf's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=rauf17&show_icons=true&count_private=true&rank_icon=github&card_width=495&line_height=24.3&theme=transparent&hide_border=true&title_color=B45309&icon_color=B45309&text_color=1F2328&ring_color=B45309"/></picture></a> <a href="https://github.com/rauf17?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=rauf17&layout=compact&langs_count=8&card_width=495&hide=jupyter%20notebook&theme=transparent&hide_border=true&title_color=F59E0B&text_color=E5E7EB"><img width="49%" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rauf17&layout=compact&langs_count=8&card_width=495&hide=jupyter%20notebook&theme=transparent&hide_border=true&title_color=B45309&text_color=1F2328"/></picture></a>
 </p>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -302,5 +313,8 @@ export default { focusedOn, mission };
 <p align="center"><i>"Ship fast. Learn faster. Keep building."</i></p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:533483,40:0f3460,70:16213e,100:1a1a2e&height=160&section=footer&text=Thanks+for+stopping+by+—+the+best+is+still+being+built.&fontSize=18&fontColor=FFFFFF&fontAlignY=65"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:533483,40:0f3460,70:16213e,100:1a1a2e&height=160&section=footer&text=Thanks+for+stopping+by+—+the+best+is+still+being+built.&fontSize=18&fontColor=FFFFFF&fontAlignY=65">
+    <img width="100%" alt="Thanks for stopping by — the best is still being built." src="assets/footer-light.svg"/>
+  </picture>
 </p>
