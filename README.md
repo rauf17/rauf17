@@ -253,6 +253,18 @@ export default { focusedOn, mission };
 
 ---
 
+## GitHub Activity
+
+<p align="center">
+<a href="https://github.com/rauf17"><img width="100%" alt="Abdul Rauf's GitHub streak" src="https://streak-stats.demolab.com?user=rauf17&background=135%2C1a1a2e%2C16213e&hide_border=true&stroke=533483&ring=F59E0B&fire=F59E0B&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=F59E0B&sideLabels=E5E7EB&dates=9CA3AF&border_radius=10&date_format=j%20M%5B%20Y%5D"/></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/rauf17"><img width="49.6%" alt="Abdul Rauf's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=rauf17&show_icons=true&count_private=true&rank_icon=github&card_width=495&line_height=24.3&bg_color=135%2C1a1a2e%2C16213e&hide_border=true&title_color=F59E0B&icon_color=F59E0B&text_color=E5E7EB&ring_color=F59E0B&border_radius=10"/></a> <a href="https://github.com/rauf17?tab=repositories"><img width="49.6%" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rauf17&layout=compact&langs_count=8&card_width=495&hide=jupyter%20notebook&bg_color=135%2C1a1a2e%2C16213e&hide_border=true&title_color=F59E0B&text_color=E5E7EB&border_radius=10"/></a>
+</p>
+
+---
+
 ## Experience
 
 **AI Intern — AI Genmat** *(Jun – Aug 2025 · Remote)*
