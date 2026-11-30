@@ -1,6 +1,6 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,30:16213e,60:0f3460,100:533483&height=280&section=header&text=Abdul%20Rauf&desc=Full-Stack%20Developer%20%7C%20AI-SaaS%20Builder%20%7C%20ML%20Engineer&fontSize=80&animation=fadeIn&fontColor=FFFFFF&descSize=20&fontAlignY=38&descAlignY=58">
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0%3A1a1a2e%2C30%3A16213e%2C60%3A0f3460%2C100%3A533483&height=280&section=header&text=Abdul%20Rauf&desc=Full-Stack%20Developer%20%7C%20AI-SaaS%20Builder%20%7C%20ML%20Engineer&fontSize=80&animation=fadeIn&fontColor=FFFFFF&descSize=20&fontAlignY=38&descAlignY=58">
     <img width="100%" alt="Abdul Rauf — Full-Stack Developer, AI-SaaS Builder, ML Engineer" src="assets/header-light.svg"/>
   </picture>
 </p>
@@ -314,7 +314,7 @@ export default { focusedOn, mission };
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:533483,40:0f3460,70:16213e,100:1a1a2e&height=160&section=footer&text=Thanks+for+stopping+by+—+the+best+is+still+being+built.&fontSize=18&fontColor=FFFFFF&fontAlignY=65">
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0%3A533483%2C40%3A0f3460%2C70%3A16213e%2C100%3A1a1a2e&height=160&section=footer&text=Thanks+for+stopping+by+—+the+best+is+still+being+built.&fontSize=18&fontColor=FFFFFF&fontAlignY=65">
     <img width="100%" alt="Thanks for stopping by — the best is still being built." src="assets/footer-light.svg"/>
   </picture>
 </p>
